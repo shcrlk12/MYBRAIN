@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="365" viewBox="0 0 800 365" font-family="Malgun Gothic, sans-serif" font-weight="bold" font-size="18" fill="#18354c">
+<rect width="800" height="365" fill="#f8fafc" rx="14"/>
+<path d="M180 50H354V307H180ZM470 50H644V307H470Z" fill="#e2effc"/>
+<path d="M180 50V307M354 50V307M470 50V307M644 50V307M760 50V307" stroke="#93a6b7" stroke-dasharray="5 4" fill="none"/>
+<path d="M180 115H760M180 285H760" stroke="#91a1b4" stroke-width="2"/>
+<text x="18" y="81">1차 전압</text><text x="18" y="111">A − B</text><text x="18" y="234">2차 정류 후</text><text x="18" y="264">필터 입력</text>
+<g text-anchor="end"><text x="170" y="73">+40 V</text><text x="170" y="122">0</text><text x="170" y="172">−40 V</text><text x="170" y="231">20 V</text><text x="170" y="291">0</text></g>
+<path d="M180 115V65H354V115H470V165H644V115H760" stroke="#0063af" stroke-width="5" fill="none"/>
+<path d="M180 285V225H354V285H470V225H644V285H760" stroke="#087765" stroke-width="5" fill="none"/>
+<g text-anchor="middle"><text x="267" y="34">Q1 + Q4</text><text x="412" y="34">영전압</text><text x="557" y="34">Q3 + Q2</text><text x="702" y="34">영전압</text>
+<text x="180" y="335">0</text><text x="354" y="335">3 µs</text><text x="470" y="335">5 µs</text><text x="644" y="335">8 µs</text><text x="750" y="335">10 µs</text></g></svg>

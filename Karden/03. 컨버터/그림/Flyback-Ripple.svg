@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430" font-family="Malgun Gothic, sans-serif" font-size="17" fill="#1c354b"><rect width="820" height="430" rx="15" fill="#f7fafc"/>
+<rect x="175" y="44" width="240" height="330" fill="#e4f1ff"/><rect x="415" y="44" width="360" height="330" fill="#e0f4ef"/>
+<text x="295" y="29" text-anchor="middle">ON</text>
+<text x="595" y="29" text-anchor="middle">OFF</text>
+<path d="M175 44V374" stroke="#91a6b8" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<text x="175" y="405" text-anchor="middle">0 µs</text>
+<path d="M415 44V374" stroke="#91a6b8" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<text x="415" y="405" text-anchor="middle">4 µs</text>
+<path d="M775 44V374" stroke="#91a6b8" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<text x="775" y="405" text-anchor="middle">10 µs</text>
+<path d="M175 148H775" stroke="#f7fafc" stroke-width="8" fill="none" />
+<path d="M175 261H775" stroke="#f7fafc" stroke-width="8" fill="none" />
+<text x="16" y="85" text-anchor="start">1차 기준 자화</text>
+<text x="16" y="109" text-anchor="start">전류 (A)</text>
+<text x="16" y="201" text-anchor="start">커패시터</text>
+<text x="16" y="225" text-anchor="start">전류 (A)</text>
+<text x="16" y="312" text-anchor="start">출력 전압</text>
+<text x="16" y="336" text-anchor="start">변화 (mV)</text>
+<text x="160" y="69" text-anchor="end">1.4</text>
+<text x="160" y="133" text-anchor="end">0.6</text>
+<text x="160" y="172" text-anchor="end">1.6</text>
+<text x="160" y="252" text-anchor="end">-1.2</text>
+<text x="160" y="289" text-anchor="end">48</text>
+<text x="160" y="369" text-anchor="end">0</text>
+<path d="M175 127L415 63L775 127" stroke="#0063af" stroke-width="4" fill="none" />
+<path d="M175 211.71428571428572H775" stroke="#697b8e" stroke-width="1.6" fill="none" stroke-dasharray="6 4"/>
+<path d="M175 246L415 246V166L775 211.71428571428572V246" stroke="#087765" stroke-width="4" fill="none" />
+<path d="M175 283L181 285L187 287L193 289L199 291L205 293L211 295L217 297L223 299L229 301L235 303L241 305L247 307L253 309L259 311L265 313L271 315L277 317L283 319L289 321L295 323L301 325L307 327L313 329L319 331L325 333L331 335L337 337L343 339L349 341L355 343L361 345L367 347L373 349L379 351L385 353L391 355L397 357L403 359L409 361L415 363L421 360.356L427 357.756L433 355.2L439 352.689L445 350.222L451 347.8L457 345.422L463 343.089L469 340.8L475 338.556L481 336.356L487 334.2L493 332.089L499 330.022L505 328L511.00000000000006 326.022L517 324.089L523 322.2L529 320.356L535 318.556L541 316.8L547 315.089L553 313.422L559 311.8L565 310.222L571 308.689L577 307.2L583 305.756L589 304.356L595 303L601 301.689L607 300.422L613 299.2L619 298.022L625 296.889L631 295.8L637 294.756L643 293.756L649 292.8L655 291.889L661 291.022L667 290.2L673 289.422L679 288.689L685 288L691 287.356L697 286.756L703 286.2L709 285.689L715 285.222L721 284.8L727 284.422L733 284.089L739 283.8L745 283.556L751 283.356L757 283.2L763 283.089L769 283.022L775 283" stroke="#b84c0d" stroke-width="4" fill="none" />
+</svg>

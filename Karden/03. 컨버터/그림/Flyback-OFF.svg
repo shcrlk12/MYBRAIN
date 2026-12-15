@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Malgun Gothic, sans-serif" font-weight="bold" text-anchor="middle"><rect width="800" height="340" rx="14" fill="#f8fafc"/><path fill="#e6eff8" d="M0 0H800V54H0Z"/>
+<text x="158" y="35" fill="#0063af" font-size="21">Flyback  ·  OFF</text>
+<text x="554" y="35" fill="#18354c" font-size="19">2차에서 출력으로 에너지 전달</text>
+<path d="M72 108V158M72 212V266" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<circle cx="72" cy="185" r="27" fill="none" stroke="#a0afbf" stroke-width="3"/>
+<text x="72" y="181" fill="#a0afbf" font-size="21">+</text>
+<text x="72" y="205" fill="#a0afbf" font-size="21">−</text>
+<text x="72" y="87" fill="#18354c" font-size="18">24 V</text>
+<path d="M72 108H261V131M261 243V266H72M386 108V131M386 243V266" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<path d="M72 108H261V131M261 243V266H72" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<path transform="translate(261 187) rotate(90)" d="M-56 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0" fill="none" stroke="#a0afbf" stroke-width="4"/>
+<g transform="translate(165 266) rotate(0)">
+<path d="M-36 0L36 -33" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<circle cx="-36" cy="0" r="5" fill="#a0afbf"/>
+<circle cx="36" cy="0" r="5" fill="#a0afbf"/>
+</g>
+<rect x="126" y="262" width="78" height="8" fill="#f8fafc"/>
+<g transform="translate(165 266) rotate(0)">
+<path d="M-36 0L36 -33" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<circle cx="-36" cy="0" r="5" fill="#a0afbf"/>
+<circle cx="36" cy="0" r="5" fill="#a0afbf"/>
+</g>
+<text x="165" y="224" fill="#18354c" font-size="18">S</text>
+<path d="M386 108V131M386 243V266H576M386 108H576" stroke="#087765" stroke-width="4" fill="none"/>
+<path transform="translate(386 187) rotate(-90)" d="M-56 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0" fill="none" stroke="#087765" stroke-width="4"/>
+<path d="M315 117V258M331 117V258" stroke="#18354c" stroke-width="3" fill="none"/>
+<circle cx="245" cy="132" r="6" fill="#18354c"/>
+<circle cx="402" cy="242" r="6" fill="#18354c"/>
+<text x="261" y="85" fill="#18354c" font-size="18">Np</text>
+<text x="386" y="85" fill="#18354c" font-size="18">Ns</text>
+<g transform="translate(479 108) rotate(0)"><path fill="#087765" d="M-18 -17V17L14 0Z"/><path d="M16 -19V19" stroke="#087765" stroke-width="4"/></g>
+<text x="479" y="80" fill="#18354c" font-size="18">D</text>
+<path d="M576 108H708V151h-14v68h28v-68h-14M708 219V266H576" stroke="#087765" stroke-width="4" fill="none"/>
+<path d="M576 108V176M554 176H598M554 192H598M576 192V266" stroke="#087765" stroke-width="4" fill="none"/>
+<circle cx="576" cy="108" r="5" fill="#087765"/>
+<circle cx="576" cy="266" r="5" fill="#087765"/>
+<text x="618" y="191" fill="#18354c" font-size="18">C</text>
+<text x="758" y="191" fill="#18354c" font-size="18">부하</text>
+<text x="547" y="161" fill="#18354c" font-size="21">+</text>
+<path transform="translate(708 242) rotate(90)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<text x="708" y="85" fill="#18354c" font-size="18">8 V</text>
+<path transform="translate(530 108) rotate(0)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<path transform="translate(442 266) rotate(180)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<path transform="translate(576 142) rotate(90)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<text x="400" y="317" fill="#18354c" font-size="19">1차 기준 자화 전류  1.4 → 0.6 A     ·     권선비  2 : 1</text>
+</svg>

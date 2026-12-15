@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "63b4015a9bb88b17",
+        "id": "a1271f1751ed547c",
         "type": "tabs",
         "children": [
           {
-            "id": "84b7a69d0ca2cbd5",
+            "id": "a7ee37029d7bea8a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2. 전자회로/Inductor (인덕터).md",
+                "file": "04. 제어공학/피드백 제어.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Inductor (인덕터)"
+              "title": "피드백 제어"
             }
           }
         ]
@@ -185,17 +185,53 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "84b7a69d0ca2cbd5",
+  "active": "a7ee37029d7bea8a",
   "lastOpenFiles": [
-    "90. Templates/기술 개념 템플릿.md",
-    "2. 전자회로/Inductor (인덕터).md",
-    "무제.md",
-    "환영합니다!.md",
-    "2. 전자회로",
-    "99. Attachments",
-    "새 폴더",
-    "90. Templates/기술 개념 템플릿.md.txt",
-    "90. Templates/새 텍스트 문서.txt",
-    "90. Templates"
+    "04. 제어공학/Bode Plot.md",
+    "04. 제어공학/피드백 제어.md",
+    "04. 제어공학/전달함수.md",
+    "04. 제어공학/안정도.md",
+    "04. 제어공학/보상기 설계.md",
+    "05. 실제 설계/인덕터 선정.md",
+    "05. 실제 설계/손실 분석.md",
+    "03. 컨버터/Boost Converter.md",
+    "05. 실제 설계/PCB Layout.md",
+    "05. 실제 설계/MOSFET 선정.md",
+    "05. 실제 설계/커패시터 선정.md",
+    "04. 제어공학/Small Signal Modeling.md",
+    "03. 컨버터/Full-Bridge Converter.md",
+    "03. 컨버터/Flyback Converter.md",
+    "03. 컨버터/Flyback 리플 계산.md",
+    "04. 제어공학/그림/Linearization.svg",
+    "04. 제어공학/그림/Feedback.svg",
+    "03. 컨버터/Boost 리플 계산.md",
+    "04. 제어공학/그림/Margins.svg",
+    "04. 제어공학/그림/RC-bode.svg",
+    "04. 제어공학/그림/PI-step.svg",
+    "04. 제어공학/그림/RC-step.svg",
+    "04. 제어공학/그림",
+    "03. 컨버터/Buck-Boost Converter.md",
+    "02. 회로 해석/Ripple.md",
+    "03. 컨버터/Boost 설계 예제 - 24 V에서 40 V로.md",
+    "00. 전력전자 목차.md",
+    "03. 컨버터/Full-Bridge 리플 계산.md",
+    "03. 컨버터/Buck-Boost 리플 계산.md",
+    "03. 컨버터/Buck 리플 계산.md",
+    "00. 계산기.md",
+    "03. 컨버터/Buck Converter.md",
+    "03. 컨버터/그림/Full-Bridge-Ripple.svg",
+    "03. 컨버터/그림/Flyback-Ripple.svg",
+    "03. 컨버터/그림/Buck-Boost-Ripple.svg",
+    "03. 컨버터/그림/Boost-Ripple.svg",
+    "02. 회로 해석/Volt-Second Balance.md",
+    "02. 회로 해석/그림",
+    "03. 컨버터/그림",
+    "전력전자/05. 실제 설계",
+    "전력전자/02. 회로 해석",
+    "전력전자",
+    "06. 프로젝트 적용",
+    "05. 실제 설계",
+    "04. 제어공학",
+    "03. 컨버터"
   ]
 }

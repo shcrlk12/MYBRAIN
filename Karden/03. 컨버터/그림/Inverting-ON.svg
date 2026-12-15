@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Malgun Gothic, sans-serif" font-weight="bold" text-anchor="middle"><rect width="800" height="340" rx="14" fill="#f8fafc"/><path fill="#e6eff8" d="M0 0H800V54H0Z"/>
+<text x="158" y="35" fill="#0063af" font-size="21">반전형  ·  ON</text>
+<text x="554" y="35" fill="#18354c" font-size="19">인덕터 저장   /   커패시터 방전</text>
+<path d="M72 108V158M72 212V266" stroke="#0063af" stroke-width="4" fill="none"/>
+<circle cx="72" cy="185" r="27" fill="none" stroke="#0063af" stroke-width="3"/>
+<text x="72" y="181" fill="#0063af" font-size="21">+</text>
+<text x="72" y="205" fill="#0063af" font-size="21">−</text>
+<text x="72" y="87" fill="#18354c" font-size="18">12 V</text>
+<g transform="translate(193 108) rotate(0)">
+<path d="M-36 0L36 0" stroke="#0063af" stroke-width="4" fill="none"/>
+<circle cx="-36" cy="0" r="5" fill="#0063af"/>
+<circle cx="36" cy="0" r="5" fill="#0063af"/>
+</g>
+<path d="M72 108H157M229 108H320M72 266H320" stroke="#0063af" stroke-width="4" fill="none"/>
+<text x="193" y="76" fill="#18354c" font-size="18">S</text>
+<path transform="translate(120 108) rotate(0)" d="M11 0L-9 -8V8Z" fill="#0063af"/>
+<path d="M320 108V131M320 243V266" stroke="#0063af" stroke-width="4" fill="none"/>
+<path transform="translate(320 187) rotate(90)" d="M-56 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0" fill="none" stroke="#0063af" stroke-width="4"/>
+<text x="284" y="194" fill="#18354c" font-size="18">L</text>
+<path transform="translate(320 120) rotate(90)" d="M11 0L-9 -8V8Z" fill="#0063af"/>
+<path d="M320 108H576M320 266H576" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<circle cx="320" cy="108" r="5" fill="#0063af"/>
+<circle cx="320" cy="266" r="5" fill="#0063af"/>
+<g transform="translate(443 108) rotate(180)"><path fill="#a0afbf" d="M-18 -17V17L14 0Z"/><path d="M16 -19V19" stroke="#a0afbf" stroke-width="4"/></g>
+<text x="443" y="80" fill="#18354c" font-size="18">D</text>
+<text x="320" y="86" fill="#18354c" font-size="18">X = 12 V</text>
+<text x="708" y="85" fill="#18354c" font-size="18">−18 V</text>
+<path d="M576 108H708V151h-14v68h28v-68h-14M708 219V266H576" stroke="#ba4c0c" stroke-width="4" fill="none"/>
+<path d="M576 108V176M554 176H598M554 192H598M576 192V266" stroke="#ba4c0c" stroke-width="4" fill="none"/>
+<circle cx="576" cy="108" r="5" fill="#ba4c0c"/>
+<circle cx="576" cy="266" r="5" fill="#ba4c0c"/>
+<text x="618" y="191" fill="#18354c" font-size="18">C</text>
+<text x="758" y="191" fill="#18354c" font-size="18">부하</text>
+<text x="547" y="217" fill="#18354c" font-size="21">+</text>
+<path transform="translate(708 242) rotate(-90)" d="M11 0L-9 -8V8Z" fill="#ba4c0c"/>
+<path transform="translate(576 143) rotate(90)" d="M11 0L-9 -8V8Z" fill="#ba4c0c"/>
+<path transform="translate(641 266) rotate(0)" d="M11 0L-9 -8V8Z" fill="#ba4c0c"/>
+<text x="400" y="317" fill="#18354c" font-size="19">공통선  0 V     ·     인덕터 전류  2.4 → 3.6 A</text>
+</svg>

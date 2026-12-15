@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="332" viewBox="0 0 800 332" font-family="Malgun Gothic, sans-serif" font-size="18" fill="#19354c"><rect width="800" height="332" fill="#f7fafc" rx="14"/>
+<path d="M94 51L94 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="94" y="302" font-size="18" fill="#19354c" text-anchor="middle">0</text>
+<path d="M203 51L203 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="203" y="302" font-size="18" fill="#19354c" text-anchor="middle">1</text>
+<path d="M312 51L312 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="312" y="302" font-size="18" fill="#19354c" text-anchor="middle">2</text>
+<path d="M421 51L421 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="421" y="302" font-size="18" fill="#19354c" text-anchor="middle">3</text>
+<path d="M530 51L530 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="530" y="302" font-size="18" fill="#19354c" text-anchor="middle">4</text>
+<path d="M639 51L639 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="639" y="302" font-size="18" fill="#19354c" text-anchor="middle">5</text>
+<path d="M748 51L748 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="748" y="302" font-size="18" fill="#19354c" text-anchor="middle">6</text>
+<path d="M94 277L748 277" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="81" y="283" font-size="18" fill="#19354c" text-anchor="end">0</text>
+<path d="M94 229.5L748 229.5" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="81" y="235.5" font-size="18" fill="#19354c" text-anchor="end">0.25</text>
+<path d="M94 182L748 182" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="81" y="188" font-size="18" fill="#19354c" text-anchor="end">0.5</text>
+<path d="M94 134.5L748 134.5" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="81" y="140.5" font-size="18" fill="#19354c" text-anchor="end">0.75</text>
+<path d="M94 87L748 87" stroke="#c9d6e0" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<text x="81" y="93" font-size="18" fill="#19354c" text-anchor="end">1</text>
+<text x="421" y="325" font-size="18" fill="#19354c" text-anchor="middle">시간 (ms)</text>
+<text x="35" y="31" font-size="18" fill="#19354c" text-anchor="start">출력 (V)</text>
+<path d="M94.0 277.00L97.3 271.38L100.5 265.94L103.8 260.65L107.1 255.51L110.3 250.53L113.6 245.70L116.9 241.01L120.2 236.46L123.4 232.04L126.7 227.76L130.0 223.60L133.2 219.56L136.5 215.64L139.8 211.84L143.1 208.15L146.3 204.57L149.6 201.09L152.9 197.72L156.1 194.45L159.4 191.27L162.7 188.19L165.9 185.20L169.2 182.30L172.5 179.48L175.8 176.75L179.0 174.10L182.3 171.52L185.6 169.02L188.8 166.60L192.1 164.25L195.4 161.97L198.6 159.75L201.9 157.60L205.2 155.51L208.4 153.49L211.7 151.52L215.0 149.62L218.3 147.77L221.5 145.97L224.8 144.23L228.1 142.54L231.3 140.89L234.6 139.30L237.9 137.76L241.2 136.26L244.4 134.80L247.7 133.39L251.0 132.02L254.2 130.69L257.5 129.39L260.8 128.14L264.0 126.93L267.3 125.75L270.6 124.60L273.9 123.49L277.1 122.41L280.4 121.36L283.7 120.35L286.9 119.36L290.2 118.41L293.5 117.48L296.7 116.58L300.0 115.70L303.3 114.86L306.6 114.03L309.8 113.23L313.1 112.46L316.4 111.71L319.6 110.98L322.9 110.27L326.2 109.58L329.4 108.91L332.7 108.26L336.0 107.64L339.3 107.03L342.5 106.43L345.8 105.86L349.1 105.30L352.3 104.76L355.6 104.24L358.9 103.73L362.1 103.23L365.4 102.75L368.7 102.29L371.9 101.84L375.2 101.40L378.5 100.97L381.8 100.56L385.0 100.16L388.3 99.77L391.6 99.39L394.8 99.03L398.1 98.67L401.4 98.33L404.6 97.99L407.9 97.67L411.2 97.35L414.5 97.04L417.7 96.75L421.0 96.46L424.3 96.18L427.5 95.91L430.8 95.65L434.1 95.39L437.4 95.14L440.6 94.90L443.9 94.67L447.2 94.44L450.4 94.22L453.7 94.01L457.0 93.80L460.2 93.60L463.5 93.40L466.8 93.22L470.0 93.03L473.3 92.85L476.6 92.68L479.9 92.51L483.1 92.35L486.4 92.19L489.7 92.04L492.9 91.89L496.2 91.74L499.5 91.60L502.8 91.47L506.0 91.34L509.3 91.21L512.6 91.08L515.8 90.96L519.1 90.85L522.4 90.73L525.6 90.62L528.9 90.51L532.2 90.41L535.5 90.31L538.7 90.21L542.0 90.12L545.3 90.03L548.5 89.94L551.8 89.85L555.1 89.76L558.3 89.68L561.6 89.60L564.9 89.53L568.1 89.45L571.4 89.38L574.7 89.31L578.0 89.24L581.2 89.17L584.5 89.11L587.8 89.05L591.0 88.99L594.3 88.93L597.6 88.87L600.9 88.82L604.1 88.76L607.4 88.71L610.7 88.66L613.9 88.61L617.2 88.56L620.5 88.52L623.7 88.47L627.0 88.43L630.3 88.39L633.5 88.35L636.8 88.31L640.1 88.27L643.4 88.23L646.6 88.19L649.9 88.16L653.2 88.12L656.4 88.09L659.7 88.06L663.0 88.03L666.3 88.00L669.5 87.97L672.8 87.94L676.1 87.91L679.3 87.88L682.6 87.86L685.9 87.83L689.1 87.81L692.4 87.78L695.7 87.76L699.0 87.74L702.2 87.72L705.5 87.70L708.8 87.68L712.0 87.66L715.3 87.64L718.6 87.62L721.8 87.60L725.1 87.58L728.4 87.56L731.6 87.55L734.9 87.53L738.2 87.52L741.5 87.50L744.7 87.49L748.0 87.47" stroke="#1261ab" stroke-width="3.5" fill="none" stroke-dasharray="none"/>
+<text x="448" y="31" font-size="18" fill="#1261ab" text-anchor="middle">입력 0 → 1 V   ·   시정수 1 ms</text>
+<path d="M203 277L203 156.89709382257405" stroke="#007767" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<circle cx="203" cy="156.89709382257405" r="5" fill="#007767"/>
+<text x="215" y="182.89709382257405" font-size="18" fill="#007767" text-anchor="start">63.2%</text>
+<path d="M421 277L421 96.45954298989415" stroke="#007767" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<circle cx="421" cy="96.45954298989415" r="5" fill="#007767"/>
+<text x="433" y="122.45954298989415" font-size="18" fill="#007767" text-anchor="start">95.0%</text>
+<path d="M639 277L639 88.28020992982624" stroke="#007767" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<circle cx="639" cy="88.28020992982624" r="5" fill="#007767"/>
+<text x="651" y="114.28020992982624" font-size="18" fill="#007767" text-anchor="start">99.3%</text>
+</svg>

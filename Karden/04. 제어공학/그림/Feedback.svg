@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="266" viewBox="0 0 800 266" font-family="Malgun Gothic, sans-serif" font-size="18" fill="#19354c"><rect width="800" height="266" fill="#f7fafc" rx="14"/>
+<rect x="233" y="60" width="145" height="60" rx="9" fill="#dfedf9" stroke="#1261ab"/>
+<text x="305.5" y="97" font-size="18" fill="#19354c" text-anchor="middle">보상기 C(s)</text>
+<rect x="475" y="60" width="156" height="60" rx="9" fill="#dfedf9" stroke="#1261ab"/>
+<text x="553" y="97" font-size="18" fill="#19354c" text-anchor="middle">제어 대상 G(s)</text>
+<rect x="348" y="174" width="145" height="60" rx="9" fill="#dfedf9" stroke="#1261ab"/>
+<text x="420.5" y="211" font-size="18" fill="#19354c" text-anchor="middle">센서 H(s)</text>
+<circle cx="137" cy="90" r="25" stroke="#19354c" stroke-width="2" fill="white"/>
+<path d="M40 90L112 90" stroke="#19354c" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M0 0L-12 -6V6Z" transform="translate(112 90)rotate(0)" fill="#19354c"/>
+<path d="M162 90L233 90" stroke="#19354c" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M0 0L-12 -6V6Z" transform="translate(233 90)rotate(0)" fill="#19354c"/>
+<path d="M378 90L475 90" stroke="#19354c" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M0 0L-12 -6V6Z" transform="translate(475 90)rotate(0)" fill="#19354c"/>
+<path d="M631 90L759 90" stroke="#19354c" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<path d="M0 0L-12 -6V6Z" transform="translate(759 90)rotate(0)" fill="#19354c"/>
+<path d="M689 90V204H493M348 204H137V115" stroke="#19354c" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<circle cx="689" cy="90" r="5" fill="#19354c"/>
+<path d="M0 0L-12 -6V6Z" transform="translate(493 204)rotate(180)" fill="#19354c"/>
+<path d="M0 0L-12 -6V6Z" transform="translate(137 115)rotate(-90)" fill="#19354c"/>
+<text x="74" y="69" font-size="18" fill="#19354c" text-anchor="middle">목표 r</text>
+<text x="197" y="69" font-size="18" fill="#19354c" text-anchor="middle">오차 e</text>
+<text x="426" y="69" font-size="18" fill="#19354c" text-anchor="middle">제어 u</text>
+<text x="699" y="69" font-size="18" fill="#19354c" text-anchor="middle">출력 y</text>
+<text x="242" y="191" font-size="18" fill="#007767" text-anchor="middle">측정값 Hy</text>
+<text x="127" y="91" font-size="18" fill="#19354c" text-anchor="middle">+</text>
+<text x="138" y="110" font-size="18" fill="#19354c" text-anchor="middle">−</text>
+</svg>

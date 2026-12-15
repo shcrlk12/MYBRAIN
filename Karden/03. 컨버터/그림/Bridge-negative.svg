@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Malgun Gothic, sans-serif" font-weight="bold" text-anchor="middle"><rect width="800" height="340" rx="14" fill="#f8fafc"/><path fill="#e6eff8" d="M0 0H800V54H0Z"/>
+<text x="158" y="35" fill="#0063af" font-size="21">Full-Bridge  ·  − 구간</text>
+<text x="554" y="35" fill="#18354c" font-size="19">Q3과 Q2 도통   /   B에서 A로</text>
+<path d="M85 90H701M85 280H701" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<text x="79" y="78" fill="#18354c" font-size="18">+40 V</text>
+<text x="53" y="285" fill="#18354c" font-size="18">0 V</text>
+<path d="M85 90H590M85 280H210" stroke="#087765" stroke-width="4" fill="none"/>
+<path d="M210 90V101M210 173V185" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<g transform="translate(210 137) rotate(90)">
+<path d="M-36 0L36 -33" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<circle cx="-36" cy="0" r="5" fill="#a0afbf"/>
+<circle cx="36" cy="0" r="5" fill="#a0afbf"/>
+</g>
+<text x="161" y="143" fill="#a0afbf" font-size="18">Q1</text>
+<path d="M210 185V197M210 269V280" stroke="#087765" stroke-width="4" fill="none"/>
+<g transform="translate(210 233) rotate(90)">
+<path d="M-36 0L36 0" stroke="#087765" stroke-width="4" fill="none"/>
+<circle cx="-36" cy="0" r="5" fill="#087765"/>
+<circle cx="36" cy="0" r="5" fill="#087765"/>
+</g>
+<text x="161" y="239" fill="#087765" font-size="18">Q2</text>
+<circle cx="210" cy="185" r="5" fill="#087765"/>
+<text x="162" y="192" fill="#18354c" font-size="18">A</text>
+<path d="M590 90V101M590 173V185" stroke="#087765" stroke-width="4" fill="none"/>
+<g transform="translate(590 137) rotate(90)">
+<path d="M-36 0L36 0" stroke="#087765" stroke-width="4" fill="none"/>
+<circle cx="-36" cy="0" r="5" fill="#087765"/>
+<circle cx="36" cy="0" r="5" fill="#087765"/>
+</g>
+<text x="541" y="143" fill="#087765" font-size="18">Q3</text>
+<path d="M590 185V197M590 269V280" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<g transform="translate(590 233) rotate(90)">
+<path d="M-36 0L36 -33" stroke="#a0afbf" stroke-width="4" fill="none"/>
+<circle cx="-36" cy="0" r="5" fill="#a0afbf"/>
+<circle cx="36" cy="0" r="5" fill="#a0afbf"/>
+</g>
+<text x="541" y="239" fill="#a0afbf" font-size="18">Q4</text>
+<circle cx="590" cy="185" r="5" fill="#087765"/>
+<text x="632" y="192" fill="#18354c" font-size="18">B</text>
+<path d="M210 185H344M456 185H590" stroke="#087765" stroke-width="4" fill="none"/>
+<path transform="translate(400 185) rotate(0)" d="M-56 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0" fill="none" stroke="#087765" stroke-width="4"/>
+<text x="400" y="142" fill="#18354c" font-size="18">변압기 1차</text>
+<path transform="translate(290 185) rotate(180)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<path transform="translate(506 185) rotate(180)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<path transform="translate(142 90) rotate(0)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<path transform="translate(142 280) rotate(180)" d="M11 0L-9 -8V8Z" fill="#087765"/>
+<text x="400" y="317" fill="#18354c" font-size="19">A = 0 V     ·     B = 40 V     ·     A − B = −40 V</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="428" viewBox="0 0 800 428" role="img" aria-label="전압 면적이 양과 음으로 같을 때 전류가 1 A에서 2.2 A로 증가한 후 1 A로 복귀한다">
+<rect width="800" height="428" rx="14" fill="#f8fafc"/>
+<g font-family="Malgun Gothic, sans-serif" font-size="18" fill="#18344a">
+<text x="24" y="34" font-weight="bold">인덕터 전압 (V)</text>
+<text x="742" y="34" text-anchor="end">L = 10 µH</text>
+<path d="M114 132V54H362V132Z" fill="#ccebe7"/>
+<path d="M362 132V184H734V132Z" fill="#ffe1cc"/>
+<path d="M114 44V205M104 132H755M114 257V376H755" stroke="#64748b" fill="none" stroke-width="2"/>
+<path d="M362 47V376M734 47V376M114 270H362M114 360H734" stroke="#93a6b7" stroke-dasharray="6 5" fill="none"/>
+<path d="M114 54H362V184H734" stroke="#244863" stroke-width="4" fill="none"/>
+<g text-anchor="end"><text x="96" y="61">+6</text><text x="96" y="138">0</text><text x="96" y="191">−4</text><text x="96" y="276">2.2</text><text x="96" y="366">1.0</text></g>
+<text x="24" y="241" font-weight="bold">인덕터 전류 (A)</text>
+<g text-anchor="middle" font-weight="bold">
+<text x="238" y="100" fill="#006558">+12 V·µs</text><text x="548" y="165" fill="#a53d00">−12 V·µs</text>
+<path d="M114 360L362 270" stroke="#007d70" stroke-width="5"/><path d="M362 270L734 360" stroke="#c44a09" stroke-width="5"/>
+<text x="214" y="296" fill="#006558">+1.2 A</text><text x="575" y="297" fill="#a53d00">−1.2 A</text>
+<circle cx="114" cy="360" r="5"/><circle cx="362" cy="270" r="5"/><circle cx="734" cy="360" r="5"/>
+<text x="114" y="405">0</text><text x="362" y="405">2 µs</text><text x="734" y="405">5 µs</text>
+</g></g></svg>

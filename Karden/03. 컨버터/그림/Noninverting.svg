@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Malgun Gothic, sans-serif" font-weight="bold" text-anchor="middle"><rect width="800" height="340" rx="14" fill="#f8fafc"/><path fill="#e6eff8" d="M0 0H800V54H0Z"/>
+<text x="158" y="35" fill="#0063af" font-size="21">4스위치 비반전형</text>
+<text x="554" y="35" fill="#18354c" font-size="19">인덕터 양쪽에서 전압을 선택한다</text>
+<path d="M80 100H240V110M240 160V210M240 260V275H80M240 275H560V260M560 210V160M560 110V100H720" stroke="#18354c" stroke-width="4" fill="none"/>
+<rect x="208" y="110" rx="7" width="64" height="50" fill="#dcecf8" stroke="#0063af" stroke-width="2"/>
+<text x="240" y="141" fill="#18354c" font-size="18">Q1</text>
+<rect x="208" y="210" rx="7" width="64" height="50" fill="#dcecf8" stroke="#0063af" stroke-width="2"/>
+<text x="240" y="241" fill="#18354c" font-size="18">Q2</text>
+<circle cx="240" cy="185" r="5" fill="#18354c"/>
+<text x="220" y="177" fill="#18354c" font-size="18">A</text>
+<rect x="528" y="110" rx="7" width="64" height="50" fill="#dcecf8" stroke="#0063af" stroke-width="2"/>
+<text x="560" y="141" fill="#18354c" font-size="18">Q3</text>
+<rect x="528" y="210" rx="7" width="64" height="50" fill="#dcecf8" stroke="#0063af" stroke-width="2"/>
+<text x="560" y="241" fill="#18354c" font-size="18">Q4</text>
+<circle cx="560" cy="185" r="5" fill="#18354c"/>
+<text x="540" y="177" fill="#18354c" font-size="18">B</text>
+<path d="M240 185H344M456 185H560" stroke="#0063af" stroke-width="4" fill="none"/>
+<path transform="translate(400 185) rotate(0)" d="M-56 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0a14 14 0 0 1 28 0" fill="none" stroke="#0063af" stroke-width="4"/>
+<text x="400" y="145" fill="#18354c" font-size="18">L</text>
+<path transform="translate(307 185) rotate(0)" d="M11 0L-9 -8V8Z" fill="#0063af"/>
+<text x="100" y="84" fill="#18354c" font-size="18">입력 +</text>
+<text x="700" y="84" fill="#18354c" font-size="18">출력 +</text>
+<path d="M560 275H720" stroke="#18354c" stroke-width="4" fill="none"/>
+<text x="400" y="312" fill="#18354c" font-size="18">공통선  0 V     ·     인덕터 전압 = A − B</text>
+</svg>

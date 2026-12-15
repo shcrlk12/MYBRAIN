@@ -1,0 +1,17 @@
+.karden-calc {
+  margin: 8px auto; padding: 14px; max-width: 460px;
+  background: var(--background-primary); color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border); border-radius: 14px;
+  display: grid; gap: 12px; font-family: var(--font-interface);
+  cursor: default;
+}
+.karden-calc .kc-row {display:flex; align-items:center; justify-content:space-between; gap:8px}
+.karden-calc input[type=text] {width:100%; min-width:0; height:42px; font: 16px var(--font-monospace)}
+.karden-calc .kc-result {padding:12px; background:var(--background-secondary); border-radius:8px}
+.karden-calc output {color:var(--text-accent); font-size:1.35em; font-weight:600; overflow-wrap:anywhere; user-select:text; -webkit-user-select:text}
+.karden-calc .kc-muted output {font-size:.88em; color:var(--text-muted); font-weight:400}
+.karden-calc .kc-examples {display:flex; flex-wrap:wrap; gap:6px}
+.karden-calc button {cursor:pointer; padding:5px 9px; font-size:var(--font-ui-small)}
+.karden-calc .kc-keys {display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:6px}
+.karden-calc .kc-keys button {height:36px; font-size:16px}
+.karden-calc .kc-keys button:nth-child(4n) {background:var(--interactive-accent); color:var(--text-on-accent)}
